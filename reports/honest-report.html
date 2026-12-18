@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<title>WeightWatch audit — simulated-honest</title>
+<style>
+body{font-family:system-ui,sans-serif;margin:2rem auto;max-width:880px;
+padding:0 1rem;color:#1c1e21;background:#fafafa}
+.card{background:#fff;border:1px solid #e3e3e3;border-radius:12px;
+padding:1.2rem 1.4rem;margin:1rem 0}
+.score{font-size:3rem;font-weight:800;color:#1a9850}
+.row{display:flex;align-items:center;gap:.6rem;margin:.3rem 0}
+.row span{width:90px} .row b{width:60px;text-align:right}
+.bar{flex:1;background:#eee;border-radius:6px;height:14px}
+.bar i{display:block;height:100%;background:#1a9850;border-radius:6px}
+table{border-collapse:collapse;width:100%}
+td,th{border-bottom:1px solid #eee;padding:.35rem .5rem;text-align:left}
+li.critical{color:#a61e4d} li.warn{color:#b35c00}
+small{color:#666}
+</style></head><body>
+<h1>WeightWatch incentive audit</h1>
+<p>Subnet <b>simulated-honest</b> · netuid None ·
+epoch 7</p>
+<div class="card"><div class="score">0/100</div>
+<b style="color:#1a9850">HEALTHY</b>
+<ul><li class="info"><b>NO_MAJOR_ANOMALY</b> — No copying, collusion cluster, stake dominance, or extreme reward concentration detected in this snapshot. Similarity alone is not proof of misconduct; treat flags as audit leads.</li></ul>
+<small>Flags are audit leads, not proof of misconduct. Honest validators
+scoring the same miners can legitimately look similar; confirm with
+stake history and timing before acting.</small></div>
+<div class="card"><h2>Top miners by stake-weighted score</h2><div class="row"><span>miner 121</span><div class="bar"><i style="width:11.5%"></i></div><b>11.5%</b></div><div class="row"><span>miner 117</span><div class="bar"><i style="width:10.9%"></i></div><b>10.9%</b></div><div class="row"><span>miner 107</span><div class="bar"><i style="width:9.2%"></i></div><b>9.2%</b></div><div class="row"><span>miner 101</span><div class="bar"><i style="width:8.7%"></i></div><b>8.7%</b></div><div class="row"><span>miner 108</span><div class="bar"><i style="width:7.0%"></i></div><b>7.0%</b></div><div class="row"><span>miner 115</span><div class="bar"><i style="width:7.0%"></i></div><b>7.0%</b></div><div class="row"><span>miner 111</span><div class="bar"><i style="width:5.8%"></i></div><b>5.8%</b></div><div class="row"><span>miner 103</span><div class="bar"><i style="width:5.6%"></i></div><b>5.6%</b></div><div class="row"><span>miner 104</span><div class="bar"><i style="width:4.8%"></i></div><b>4.8%</b></div><div class="row"><span>miner 113</span><div class="bar"><i style="width:3.9%"></i></div><b>3.9%</b></div></div>
+<div class="card"><h2>Metrics</h2><table><tr><td>validators</td><td>12</td></tr><tr><td>miners_scored</td><td>24</td></tr><tr><td>stake_hhi</td><td>0.1216</td></tr><tr><td>effective_validators</td><td>8.23</td></tr><tr><td>top_validator_stake_share</td><td>0.2072</td></tr><tr><td>miner_hhi</td><td>0.067</td></tr><tr><td>miner_gini</td><td>0.4248</td></tr><tr><td>miner_entropy_bits</td><td>4.167</td></tr><tr><td>top1_miner_share</td><td>0.1151</td></tr><tr><td>top5_miner_share</td><td>0.4729</td></tr><tr><td>median_pair_cosine</td><td>0.903</td></tr><tr><td>effective_copy_threshold</td><td>0.98</td></tr><tr><td>similar_pairs_ge_0.90</td><td>34</td></tr><tr><td>copy_pairs_ge_threshold</td><td>0</td></tr><tr><td>largest_similarity_cluster</td><td>0</td></tr><tr><td>self_dealing_validators</td><td>0</td></tr></table></div>
+<div class="card"><h2>Most similar validator pairs</h2>
+<table><tr><th>UID A</th><th>UID B</th><th>cosine</th>
+<th>combined stake</th></tr><tr><td>0</td><td>4</td><td>0.9663</td><td>14.3%</td></tr><tr><td>0</td><td>11</td><td>0.9589</td><td>11.9%</td></tr><tr><td>4</td><td>9</td><td>0.9545</td><td>18.9%</td></tr><tr><td>0</td><td>1</td><td>0.9495</td><td>5.1%</td></tr><tr><td>7</td><td>10</td><td>0.9450</td><td>20.0%</td></tr><tr><td>4</td><td>11</td><td>0.9385</td><td>21.7%</td></tr><tr><td>1</td><td>11</td><td>0.9381</td><td>12.5%</td></tr><tr><td>9</td><td>11</td><td>0.9375</td><td>16.6%</td></tr><tr><td>5</td><td>8</td><td>0.9335</td><td>9.3%</td></tr><tr><td>2</td><td>7</td><td>0.9332</td><td>36.6%</td></tr><tr><td>4</td><td>8</td><td>0.9285</td><td>17.6%</td></tr><tr><td>6</td><td>11</td><td>0.9273</td><td>13.4%</td></tr><tr><td>0</td><td>8</td><td>0.9270</td><td>7.8%</td></tr><tr><td>6</td><td>7</td><td>0.9261</td><td>19.6%</td></tr><tr><td>6</td><td>10</td><td>0.9230</td><td>7.8%</td></tr></table></div>
+</body></html>

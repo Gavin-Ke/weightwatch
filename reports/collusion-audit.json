@@ -1,0 +1,321 @@
+{
+  "subnet": "simulated-collusion",
+  "netuid": null,
+  "epoch": 7,
+  "risk_score": 64.0,
+  "verdict": "HIGH RISK",
+  "metrics": {
+    "validators": 12,
+    "miners_scored": 24,
+    "stake_hhi": 0.1216,
+    "effective_validators": 8.23,
+    "top_validator_stake_share": 0.2072,
+    "miner_hhi": 0.0733,
+    "miner_gini": 0.4449,
+    "miner_entropy_bits": 4.117,
+    "top1_miner_share": 0.1515,
+    "top5_miner_share": 0.5034,
+    "median_pair_cosine": 0.8734,
+    "effective_copy_threshold": 0.98,
+    "similar_pairs_ge_0.90": 22,
+    "copy_pairs_ge_threshold": 6,
+    "largest_similarity_cluster": 4,
+    "self_dealing_validators": 0
+  },
+  "miner_ranking": [
+    {
+      "miner": "121",
+      "score_share": 0.1515
+    },
+    {
+      "miner": "122",
+      "score_share": 0.1128
+    },
+    {
+      "miner": "123",
+      "score_share": 0.098
+    },
+    {
+      "miner": "117",
+      "score_share": 0.0741
+    },
+    {
+      "miner": "101",
+      "score_share": 0.0671
+    },
+    {
+      "miner": "107",
+      "score_share": 0.0603
+    },
+    {
+      "miner": "108",
+      "score_share": 0.0535
+    },
+    {
+      "miner": "111",
+      "score_share": 0.052
+    },
+    {
+      "miner": "115",
+      "score_share": 0.0468
+    },
+    {
+      "miner": "103",
+      "score_share": 0.037
+    },
+    {
+      "miner": "104",
+      "score_share": 0.035
+    },
+    {
+      "miner": "113",
+      "score_share": 0.0339
+    },
+    {
+      "miner": "116",
+      "score_share": 0.023
+    },
+    {
+      "miner": "112",
+      "score_share": 0.0208
+    },
+    {
+      "miner": "110",
+      "score_share": 0.0192
+    },
+    {
+      "miner": "114",
+      "score_share": 0.0182
+    },
+    {
+      "miner": "118",
+      "score_share": 0.0155
+    },
+    {
+      "miner": "105",
+      "score_share": 0.0133
+    },
+    {
+      "miner": "119",
+      "score_share": 0.0126
+    },
+    {
+      "miner": "106",
+      "score_share": 0.0126
+    },
+    {
+      "miner": "109",
+      "score_share": 0.0123
+    },
+    {
+      "miner": "100",
+      "score_share": 0.0111
+    },
+    {
+      "miner": "120",
+      "score_share": 0.0097
+    },
+    {
+      "miner": "102",
+      "score_share": 0.0097
+    }
+  ],
+  "similar_pairs": [
+    {
+      "a": 0,
+      "b": 3,
+      "cosine": 0.9993,
+      "combined_stake_share": 0.1486
+    },
+    {
+      "a": 0,
+      "b": 2,
+      "cosine": 0.9992,
+      "combined_stake_share": 0.2297
+    },
+    {
+      "a": 1,
+      "b": 3,
+      "cosine": 0.9992,
+      "combined_stake_share": 0.1546
+    },
+    {
+      "a": 2,
+      "b": 3,
+      "cosine": 0.9992,
+      "combined_stake_share": 0.3335
+    },
+    {
+      "a": 0,
+      "b": 1,
+      "cosine": 0.9989,
+      "combined_stake_share": 0.0507
+    },
+    {
+      "a": 1,
+      "b": 2,
+      "cosine": 0.9988,
+      "combined_stake_share": 0.2356
+    },
+    {
+      "a": 4,
+      "b": 9,
+      "cosine": 0.9545,
+      "combined_stake_share": 0.1893
+    },
+    {
+      "a": 7,
+      "b": 10,
+      "cosine": 0.945,
+      "combined_stake_share": 0.1997
+    },
+    {
+      "a": 4,
+      "b": 11,
+      "cosine": 0.9385,
+      "combined_stake_share": 0.2173
+    },
+    {
+      "a": 9,
+      "b": 11,
+      "cosine": 0.9375,
+      "combined_stake_share": 0.1656
+    },
+    {
+      "a": 5,
+      "b": 8,
+      "cosine": 0.9335,
+      "combined_stake_share": 0.0929
+    },
+    {
+      "a": 4,
+      "b": 8,
+      "cosine": 0.9285,
+      "combined_stake_share": 0.1758
+    },
+    {
+      "a": 6,
+      "b": 11,
+      "cosine": 0.9273,
+      "combined_stake_share": 0.134
+    },
+    {
+      "a": 6,
+      "b": 7,
+      "cosine": 0.9261,
+      "combined_stake_share": 0.196
+    },
+    {
+      "a": 6,
+      "b": 10,
+      "cosine": 0.923,
+      "combined_stake_share": 0.078
+    },
+    {
+      "a": 10,
+      "b": 11,
+      "cosine": 0.9203,
+      "combined_stake_share": 0.1376
+    },
+    {
+      "a": 5,
+      "b": 6,
+      "cosine": 0.9147,
+      "combined_stake_share": 0.0748
+    },
+    {
+      "a": 7,
+      "b": 9,
+      "cosine": 0.9106,
+      "combined_stake_share": 0.2276
+    },
+    {
+      "a": 6,
+      "b": 8,
+      "cosine": 0.91,
+      "combined_stake_share": 0.0925
+    },
+    {
+      "a": 7,
+      "b": 8,
+      "cosine": 0.9098,
+      "combined_stake_share": 0.2141
+    },
+    {
+      "a": 7,
+      "b": 11,
+      "cosine": 0.9061,
+      "combined_stake_share": 0.2556
+    },
+    {
+      "a": 4,
+      "b": 5,
+      "cosine": 0.903,
+      "combined_stake_share": 0.1581
+    }
+  ],
+  "clusters": [
+    [
+      0,
+      1,
+      2,
+      3
+    ]
+  ],
+  "findings": [
+    {
+      "severity": "critical",
+      "code": "WEIGHT_COPYING",
+      "message": "6 validator pair(s) have near-identical weight vectors (cosine >= 0.980, epoch median 0.873); classic weight-copying or a single operator behind several UIDs.",
+      "evidence": {
+        "pairs": [
+          {
+            "a": 0,
+            "b": 3,
+            "cosine": 0.9993,
+            "combined_stake_share": 0.1486
+          },
+          {
+            "a": 0,
+            "b": 2,
+            "cosine": 0.9992,
+            "combined_stake_share": 0.2297
+          },
+          {
+            "a": 1,
+            "b": 3,
+            "cosine": 0.9992,
+            "combined_stake_share": 0.1546
+          },
+          {
+            "a": 2,
+            "b": 3,
+            "cosine": 0.9992,
+            "combined_stake_share": 0.3335
+          },
+          {
+            "a": 0,
+            "b": 1,
+            "cosine": 0.9989,
+            "combined_stake_share": 0.0507
+          }
+        ]
+      }
+    },
+    {
+      "severity": "critical",
+      "code": "COLLUSION_CLUSTER",
+      "message": "4 validators form a high-similarity cluster (cosine >= 0.970 vs epoch median 0.873): [0, 1, 2, 3]. Independent validators rarely agree this precisely by chance.",
+      "evidence": {
+        "clusters": [
+          [
+            0,
+            1,
+            2,
+            3
+          ]
+        ]
+      }
+    }
+  ]
+}
